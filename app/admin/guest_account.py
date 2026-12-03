@@ -7,7 +7,34 @@ from ..models.hotel import Reservation
 from ..services.guest_account import (GuestAccountError, account_summary,
                                       parse_payment_amount, record_guest_payment)
 
-FRONT_DESK = ("admin", "manager", "receptionist")
+FRONT_DESK = ("admin", "manager",
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+               "receptionist")
 
 
 @bp.get("/hotel/reservations/<int:reservation_id>/account")
