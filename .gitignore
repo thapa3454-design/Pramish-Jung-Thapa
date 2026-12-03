@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+instance/
+*.db
+*.sqlite3
+app/static/uploads/*
+!app/static/uploads/.gitkeep
+backups/
+
+# Private guest identity documents
+/instance/private_guest_documents/
